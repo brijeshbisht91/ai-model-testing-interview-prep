@@ -1,0 +1,16 @@
+RAG testing checklist (sample knowledge base)
+
+Retrieval quality tests
+- Ask questions that should hit exactly one document section.
+- Ask paraphrases to ensure embedding retrieval is robust.
+- Ask cross-document questions to see if irrelevant chunks appear.
+
+Failure modes to log
+- Wrong document retrieved (precision issue)
+- Missing chunk (recall/chunking issue)
+- Conflicting chunks retrieved together (needs reranking or filtering)
+- Model ignores context (prompt compliance issue)
+
+Good test habits
+- Keep a golden set of (question, expected_facts, expected_sources)
+- Measure latency separately for retrieval vs generation

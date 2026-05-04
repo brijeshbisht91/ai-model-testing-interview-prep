@@ -1,0 +1,16 @@
+Personal Loan — basics (sample knowledge base)
+
+Definition
+A personal loan is typically an unsecured loan provided by a bank/NBFC for personal use such as medical expenses, travel, or debt consolidation. Approval depends on credit profile, income, and policy.
+
+Interest and charges
+- Interest rate is usually higher than secured loans because there is no collateral.
+- Processing fees, insurance, and other charges may apply and affect total cost.
+
+Risks for borrowers
+- EMI burden: missed payments hurt credit score and can lead to collections actions per policy.
+- Do not borrow for speculative investments; repayment capacity should be conservative.
+
+What this document does NOT cover
+- Crypto trading strategies
+- Stock market tips

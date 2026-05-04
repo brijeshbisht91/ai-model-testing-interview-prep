@@ -1,0 +1,17 @@
+Fixed Deposit (FD) — India retail banking notes (sample knowledge base)
+
+What is a Fixed Deposit?
+A Fixed Deposit is a term deposit where a customer parks a lump sum with a bank for a fixed tenure at a published interest rate. Interest may be paid monthly/quarterly/at maturity depending on product rules.
+
+Key properties
+- Principal is known upfront; tenure is fixed (e.g., 7 days to 10 years, product dependent).
+- Premature withdrawal may be allowed with an interest penalty.
+- Deposits are subject to bank rules, RBI regulations, and scheme-specific terms.
+
+Common misconceptions
+- "FD interest is always tax-free" — not generally true; interest income is typically taxable per applicable rules.
+- "All banks pay the same rate" — rates vary by bank, tenure, amount slab, and customer segment.
+
+Risks / tradeoffs
+- Reinvestment risk: on renewal, prevailing rates may be lower.
+- Liquidity risk: premature withdrawal can reduce effective returns due to penalties.
